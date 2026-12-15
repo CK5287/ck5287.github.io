@@ -1,0 +1,223 @@
+/* CK Games: home page style. Colours follow the games: sky blue, sunshine yellow, water. */
+:root {
+  --sky: #dff2ff;
+  --sky-deep: #4aa8f0;
+  --navy: #232878;
+  --ink: #1f2440;
+  --muted: #4f5675;
+  --sun: #ffc93c;
+  --pink: #ec4d8a;
+  --card: #ffffff;
+  --line: #d5e3f2;
+  --radius: 20px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--sky);
+  line-height: 1.5;
+}
+
+.wrap {
+  width: min(1120px, 100% - 40px);
+  margin: 0 auto;
+}
+
+/* Header */
+.top {
+  position: relative;
+  background: linear-gradient(180deg, #5cb8ff 0%, #8fd0ff 100%);
+  color: #fff;
+  padding: 48px 0 96px;
+  text-align: center;
+}
+.brand {
+  display: inline-block;
+  margin: 0 0 16px;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: var(--sun);
+  color: var(--navy);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+.top h1 {
+  margin: 0 auto;
+  max-width: 18ch;
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  line-height: 1.1;
+  text-shadow: 0 3px 0 rgba(35, 40, 120, 0.35);
+}
+.lead {
+  margin: 16px auto 0;
+  max-width: 40ch;
+  font-size: 1.15rem;
+  color: #f4fbff;
+}
+.waves {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 60px;
+  fill: var(--sky);
+}
+
+/* Game list */
+main { padding: 24px 0 56px; }
+.section-title {
+  margin: 24px 0 20px;
+  font-size: 1.6rem;
+  color: var(--navy);
+}
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+.game {
+  display: flex;
+  flex-direction: column;
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 6px 0 var(--line);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.game:not(.soon):hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 0 var(--line);
+}
+.picture {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  background: #bfe4ff;
+}
+.picture img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.badge.new { background: var(--pink); color: #fff; }
+
+.details {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px 22px 22px;
+}
+.details h3 {
+  margin: 0 0 8px;
+  font-size: 1.3rem;
+  color: var(--navy);
+}
+.details p { margin: 0 0 14px; color: var(--muted); }
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 18px;
+  padding: 0;
+  list-style: none;
+}
+.tags li {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--sky);
+  color: var(--navy);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.play {
+  margin-top: auto;
+  display: block;
+  padding: 14px;
+  border-radius: 14px;
+  background: var(--pink);
+  color: #fff;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 4px 0 #b8336a;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+.play:hover { background: #f05d96; }
+.play:active { transform: translateY(3px); box-shadow: 0 1px 0 #b8336a; }
+.play:focus-visible, .picture:focus-visible {
+  outline: 4px solid var(--sun);
+  outline-offset: 3px;
+}
+.details .note {
+  margin: 10px 0 0;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* "Coming soon" card */
+.game.soon {
+  border-style: dashed;
+  box-shadow: none;
+  background: rgba(255, 255, 255, 0.55);
+}
+.soon-art {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 9;
+  background: repeating-linear-gradient(135deg, #eaf6ff 0 18px, #dcefff 18px 36px);
+}
+.soon-art span {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--sun);
+  color: var(--navy);
+  font-size: 2.4rem;
+  font-weight: 800;
+}
+
+/* How to play */
+.how {
+  margin-top: 48px;
+  padding: 8px 28px 20px;
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+}
+.how ol { padding-left: 1.3em; margin: 0 0 12px; }
+.how li { margin: 6px 0; }
+.how p { color: var(--muted); margin: 0; }
+
+footer {
+  padding: 24px 0 32px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .game, .play { transition: none; }
+  .game:not(.soon):hover { transform: none; }
+}

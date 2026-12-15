@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CK Games: free games to play in your browser</title>
+  <meta name="description" content="Free, family-friendly games you can play right in your web browser. No download needed.">
+  <!-- How the site looks when its link is shared in chat apps and social media. -->
+  <meta property="og:title" content="CK Games">
+  <meta property="og:description" content="Free, family-friendly games you can play right in your web browser.">
+  <meta property="og:image" content="https://ck5287.github.io/images/share.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="flood-rescue/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <p class="brand">CK Games</p>
+      <h1>Free games you play right in your browser</h1>
+      <p class="lead">No downloads and no sign-up. Pick a game and press Play.</p>
+    </div>
+    <svg class="waves" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 40 C 180 80 360 0 540 40 S 900 80 1080 40 S 1350 10 1440 40 V80 H0 Z"/>
+    </svg>
+  </header>
+
+  <main class="wrap">
+    <h2 class="section-title">Games</h2>
+    <div class="games">
+
+      <!-- ===== ONE GAME =====
+           To add a new game: copy everything from here to "END OF GAME",
+           paste it below, and change the link, picture, name and text. -->
+      <article class="game">
+        <a class="picture" href="flood-rescue/">
+          <img src="images/flood-rescue.jpg" width="800" height="450"
+               alt="Title screen: the hero holds a rainbow umbrella on a floating island above rising flood water, while neighbours and a puppy wait to be rescued.">
+          <span class="badge new">New</span>
+        </a>
+        <div class="details">
+          <h3>Sunimbus: Flood Rescue</h3>
+          <p>The water is rising! Climb the tower, glide with your umbrella and save every neighbour and pet before the flood catches up.</p>
+          <ul class="tags">
+            <li>Platformer</li>
+            <li>2 levels</li>
+            <li>Keyboard</li>
+          </ul>
+          <a class="play" href="flood-rescue/">Play now</a>
+          <p class="note">Takes a few seconds to load. Best on a computer.</p>
+        </div>
+      </article>
+      <!-- ===== END OF GAME ===== -->
+
+      <article class="game soon" aria-label="More games coming soon">
+        <div class="soon-art" aria-hidden="true">
+          <span>?</span>
+        </div>
+        <div class="details">
+          <h3>More games coming soon</h3>
+          <p>New games are on the way. Come back soon!</p>
+        </div>
+      </article>
+
+    </div>
+
+    <section class="how">
+      <h2 class="section-title">How to play</h2>
+      <ol>
+        <li><strong>Press Play</strong> on a game.</li>
+        <li><strong>Wait a few seconds</strong> while it loads. The first visit takes longest.</li>
+        <li><strong>Click the game</strong> once to start it and turn the sound on.</li>
+      </ol>
+      <p>Your best scores are saved in your browser, so they are still there next time.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>&copy; 2026 CK Games. Games run in your browser with Python, using pygbag and pygame-ce.</p>
+    </div>
+  </footer>
+</body>
+</html>
